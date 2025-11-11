@@ -1,0 +1,69 @@
+{
+    "invoice_info": {
+        "company_name": "CODE CLENT",
+        "address": "19, rue de place 1 mai",
+        "city": "Alger Centre",
+        "date": "4/20/2016",
+        "numero": "2016",
+        "article_number": "160100000",
+        "due_date": "5/20/2016"
+    },
+    "client_info": {
+        "name": "Mao petite entreprise</s_nm><s_price> 0002</s_price><sep/><s_nm> 19, rue de place 1 mai</s_nm><s_price> CLIENT</s_price><sep/><s_nm> Alger Centre</s_nm><s_unitprice> 16,000</s_unitprice><s_cnt> SARL EL HANA</s_nm><s_unitprice> 00-00-52-12-</s_unitprice><s_cnt> TRI DE BEJAIA SETIF</s_nm><s_unitprice> 19000</s_unitprice><s_cnt> TRI :",
+        "company": "EL HANA"
+    },
+    "items": [
+        {
+            "reference": "c1002",
+            "unit_price": "1002",
+            "quantity": "1001",
+            "total_price": "2.00"
+        },
+        {
+            "reference": "C1003",
+            "unit_price": "1002",
+            "quantity": "4.00",
+            "total_price": "4,012.00"
+        },
+        {
+            "reference": "C1005",
+            "unit_price": "1003",
+            "quantity": "1003",
+            "total_price": "5,020.00"
+        },
+        {
+            "reference": "c1006",
+            "unit_price": "1004",
+            "quantity": "1005",
+            "total_price": "6,000"
+        },
+        {
+            "reference": "C1006",
+            "unit_price": "1006",
+            "quantity": "7",
+            "total_price": "11,066.00"
+        },
+        {
+            "reference": "C1008",
+            "unit_price": "1007",
+            "quantity": "8",
+            "total_price": "11,8,826.00"
+        },
+        {
+            "reference": "C1009",
+            "unit_price": "1008",
+            "quantity": "10.00",
+            "total_price": "19,152.00"
+        },
+        {
+            "reference": "C1010",
+            "unit_price": "1009",
+            "quantity": "10",
+            "total_price": "10,090.00"
+        }
+    ],
+    "totals": {
+        "subtotal": "18,020.00",
+        "total": "18,020.00"
+    }
+}
